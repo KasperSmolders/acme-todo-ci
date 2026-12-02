@@ -1,0 +1,14 @@
+on:
+  push:
+    branches:
+    - main
+
+jobs:
+  get_info:
+    name: get_info
+    runs-on: ubuntu
+    steps:
+    - run: hostname
+    - run: whoami
+    - run: lsb_release -a
+    - run: ls
