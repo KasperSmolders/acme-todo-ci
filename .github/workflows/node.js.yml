@@ -1,5 +1,8 @@
 name: Opdracht2
 
+permissions:
+  actions: read
+
 on:
   push:
     branches: [ "main" ]
