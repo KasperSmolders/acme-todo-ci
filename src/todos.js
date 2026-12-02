@@ -4,7 +4,7 @@ function createStore() {
   const todos = [];
 
   return {
-    list() {
+    list() 
       return [...todos];
     },
     add({ title }) {
