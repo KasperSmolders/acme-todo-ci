@@ -10,5 +10,5 @@ jobs:
     steps:
     - run: hostname
     - run: whoami
-    - run: lsb_release -a
+    - run: uname
     - run: ls
