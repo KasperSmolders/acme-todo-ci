@@ -17,10 +17,6 @@ function readJson(req) {
   });
 }
 
-function send(res, status, data) {
-  res.writeHead(status, { 'Content-Type': 'application/json' });
-  res.end(JSON.stringify(data));
-}
 
 function createApp(store) {
   return http.createServer(async (req, res) => {
